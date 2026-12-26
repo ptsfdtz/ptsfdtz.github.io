@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<search>
+  <entry>
+    <title>从这里开始</title>
+    <url>/2024/10/31/hello-world/</url>
+    <content><![CDATA[想看看有哪些可以直接使用的小工具？项目索引按用途整理了桌面软件、学习工具和网页实验。要查一段命令或一门语言的用法，可以直接打开开发笔记。
+
+
+文章按时间收录在归档中。也可以通过标签和分类浏览相关内容。
+]]></content>
+      <categories>
+        <category>站点</category>
+      </categories>
+      <tags>
+        <tag>开源项目</tag>
+        <tag>开发笔记</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>页面未找到</title>
+    <url>/404.html</url>
+    <content><![CDATA[404 · 这里没有对应的文章链接可能已经更新。可以从首页、归档或项目索引开始，也可以在站内搜索标题。
+]]></content>
+  </entry>
+  <entry>
+    <title>关于</title>
+    <url>/about/index.html</url>
+    <content><![CDATA[个人简介我是一名来自南京工业大学的学生， 热爱编程，喜欢研究计算机相关的技术。
+]]></content>
+  </entry>
+  <entry>
+    <title>书单</title>
+    <url>/books/index.html</url>
+    <content><![CDATA[开发阅读入口
+开发笔记
+Go 语言入门笔记 
+Next.js 练习 
+
+]]></content>
+  </entry>
+  <entry>
+    <title>分类</title>
+    <url>/categories/index.html</url>
+    <content><![CDATA[]]></content>
+  </entry>
+  <entry>
+    <title>友情链接</title>
+    <url>/links/index.html</url>
+    <content><![CDATA[]]></content>
+  </entry>
+  <entry>
+    <title>项目索引</title>
+    <url>/repository/index.html</url>
+    <content><![CDATA[这里列出部分公开项目。每个链接都指向对应仓库，可查看源码、安装说明和版本记录。
+日常工具
+LiteMark  · 用多标签编辑和预览 Markdown。
+LiteExif  · 读取照片参数，按模板批量导出水印。
+LiteSync  · 将文件夹单向镜像到另一目录。
+LitePulse  · 用桌面悬浮窗查看系统负载与进程占用。
+
+学习与演示
+NextClass  · 自定义学期和节次，按周查看课表。
+oralcalc  · 生成、预览和导出口算练习。
+physics-lab  · 通过动画与图表观察运动规律。
+开发笔记 · 按语言和开发工具查阅学习记录。
+
+浏览所有公开仓库 ↗ 
+]]></content>
+  </entry>
+  <entry>
+    <title>标签</title>
+    <url>/tags/index.html</url>
+    <content><![CDATA[]]></content>
+  </entry>
+</search>
