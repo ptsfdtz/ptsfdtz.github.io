@@ -192,7 +192,7 @@ navbar:
       path: /
       icon: fa-regular fa-house # can be empty
     Archives:
-      path: /archives
+      path: /archives/
       icon: fa-regular fa-archive # can be empty
     # Status:
     #   path: https://status.ohevan.com/
@@ -200,16 +200,19 @@ navbar:
     About:
       icon: fa-regular fa-user
       submenus:
-        Me: /about
+        Me: /about/
         Github: https://github.com/ptsfdtz
         Blog: https://ptsfdtz.github.io/
         # Friends: /links/
     Links:
       icon: fa-regular fa-link
       submenus:
-        my-Note: https://ptsfdtz.github.io/note/
+        开发笔记: https://ptsfdtz.github.io/notes/
         Offline-njtech: https://github.com/ptsfdtz/Offline-njtech
         # Link3: /link3
+    项目:
+      path: /repository/
+      icon: fa-solid fa-code
     Friends:
       icon: fa-solid fa-link
       path: /links/
@@ -217,7 +220,7 @@ navbar:
   # Navbar search (local search). Requires hexo-generator-searchdb (npm i hexo-generator-searchdb). See https://github.com/theme-next/hexo-generator-searchdb
   search:
     # Whether to enable
-    enable: false
+    enable: true
     # Preload search data when the page loads
     preload: true
 # NAVIGATION BAR <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
@@ -344,11 +347,7 @@ comment:
       turnstileKey: # Turnstile key. See https://waline.js.org/reference/client/props.html#turnstilekey
       reaction: false # Waline reaction. See https://waline.js.org/reference/client/props.html#reaction
     # Gitalk comment system. See https://github.com/gitalk/gitalk
-    gitalk:
-      clientID: Ov23ctibbQaf9VrDauCW # GitHub Application Client ID
-      clientSecret: 42891821134ee0fbea67bfa4de1db5f4c2040db0 # GitHub Application Client Secret
-      repo: Gitalk
-      owner: ptsfdtz # GitHub repository owner
+    gitalk: {}
     # Twikoo comment system. See https://twikoo.js.org/
     twikoo:
       version: 1.6.10 # Twikoo version, do not modify if you dont know what it is

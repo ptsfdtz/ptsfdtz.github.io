@@ -1,7 +1,10 @@
 ---
-title: 404 Not Found：该页无法显示
+title: 页面未找到
 toc: false
 comments: false
-permalink: /404
+permalink: 404.html
 ---
-<script type="text/javascript" src="//www.qq.com/404/search_children.js" charset="utf-8" homePageUrl="<%- config.url %>" homePageName="回到我的主页"></script>
+
+## 404 · 这里没有对应的文章
+
+链接可能已经更新。可以从[首页](/)、[归档](/archives/)或[项目索引](/repository/)开始，也可以在站内搜索标题。
